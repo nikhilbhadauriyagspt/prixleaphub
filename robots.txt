@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prixleaphub.co/sitemap.xml

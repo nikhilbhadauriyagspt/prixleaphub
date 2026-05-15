@@ -1,0 +1,54 @@
+/* Custom Styles for PrixLeap Hub PHP Version */
+
+body {
+    font-family: 'Google Sans', sans-serif;
+    background-color: #eef1f5;
+    color: #0f172a;
+    padding-top: 86px;
+    /* Space for fixed header */
+}
+
+@media (max-width: 1024px) {
+    body {
+        padding-top: 84px;
+    }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #9ca3af;
+    border-radius: 20px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Animations for Mobile Menu */
+#mobile-menu-content {
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav-link-ltr {
+    position: relative;
+}
+
+.nav-link-ltr::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: #f59e0b;
+    transition: width 0.3s ease;
+}
+
+.nav-link-ltr:hover::after {
+    width: 100%;
+    left: 0;
+}
